@@ -28,7 +28,7 @@ Robotics engineer with a background in Electrical Engineering from Kasetsart Uni
 
 ## 🤖 Professional & Research Experience
 
-### System Developer (Freelance) — KU-VDL (Kasetsart University Veterinary Diagnostic Laboratory)
+### Full Stack Developer (Freelance) — KU-VDL (Kasetsart University Veterinary Diagnostic Laboratory)
 *November 2026 – Present*
 - Developing an end-to-end computer vision system for 12-class canine white blood cell detection in blood smear images for veterinary diagnostics.
 
