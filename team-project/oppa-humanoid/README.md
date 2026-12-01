@@ -11,3 +11,5 @@ Humanoid robotics project exploring locomotion, motion control, and whole-body c
 
 ## 👥 Contributors
 - [Varintorn Marktoum](../../team-members/member-1.md)
+- [Thanabhum Kunmas](../../team-members/member-2.md)
+- [Napat Prapakamol](../../team-members/member-3.md)
