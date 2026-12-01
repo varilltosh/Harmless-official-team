@@ -54,7 +54,6 @@ Electrical Engineering student at Kasetsart University (International Undergradu
 - **Academic Focus:** Electrical & Electronic Engineering, Robotics and Automation, Control Systems, Artificial Intelligence, Image Processing, Renewable Energy Systems
 
 ### Certifications & Continuous Learning
-- **Completed Course:** IBM — *Generative AI: Prompt Engineering Basics*
 - **Project-Based Focus:** ROS 2 & Robot Simulation, Humanoid Robotics & Motion Imitation, Computer Vision & Deep Learning, Industrial Automation & PLC, IIoT & Industrial Communication, Python Algorithms
 
 ---
