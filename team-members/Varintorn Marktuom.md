@@ -1,4 +1,4 @@
-# Varintorn Marktoum 👋
+# Varintorn Marktuom 👋
 
 **Robotics Software Engineer | Computer Vision Engineer**
 
