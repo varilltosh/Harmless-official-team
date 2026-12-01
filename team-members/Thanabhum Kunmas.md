@@ -1,4 +1,4 @@
-# Thanabhum Kunmas (Pooh) 👋
+# Thanabhum Kunmas 👋
 
 **Robotics & AI Engineer | Electrical Engineering | Intelligent Automation**  
 🔗 **GitHub:** [@thanabhumk](https://github.com/thanabhumk) · **Location:** Thailand
