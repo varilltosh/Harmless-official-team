@@ -1,7 +1,7 @@
 # Varintorn Marktoum 👋
 
 **Robotics Software Engineer | Computer Vision Engineer**
-
+🔗 **GitHub:** [@varilltosh](https://github.com/varilltosh) · **Location:** Thailand
 Robotics engineer with a background in Electrical Engineering from Kasetsart University and hands-on experience developing autonomous robotic systems. My journey started with mobile service robots (Pepper and TurtleBot), expanding into RGB-D perception, 3D object detection, ADAS development, and veterinary diagnostic imaging. Currently focused on humanoid service robots—exploring perception, manipulation, and motion control in human-centered environments.
 
 ---
